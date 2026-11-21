@@ -1,0 +1,6 @@
+Edwards, L., Chien, J., Kumwenda, M., Hakizimzna, N., & Rwagasana, C. S. (2025). Quantifying the revenue implications of the AfCFTA for Rwanda (Working paper RWA-25116). International Growth Centre. https://www.theigc.org/sites/default/files/2025-12/Edwards-Chien-Kumwenda-Hakizimzna-Rwagasana-Working-Paper-September-2025%20.pdf
+de Melo, J., & Regolo, J. (2014). Revenue and welfare implications for Rwanda and Uganda of finalizing an Economic Partnership Agreement with the EU (Working paper). International Growth Centre. https://archive-ouverte.unige.ch/unige:47262
+Rwanda imports by HS code and partner country | UN Comtrade (https://comtradeplus.un.org/en/trade-statistics?type=C&freq=A&cl=HS&cmd=TOTAL&period=2025,2023,2021,2024,2022,2019,2018,2016,2014,2015,2010&reporter=646&partner=all&flow=M&partner2=0&mot=0&customs=C00&breakdown=plus&aggregate=NONE) 
+Easyship. (n.d.). Rwanda import duty and taxes calculator. https://www.easyship.com/duties-and-taxes-calculator/rwanda
+World Bank. (n.d.). Rwanda trade summary [Data set]. World Integrated Trade Solution (WITS). https://wits.worldbank.org/CountryProfile/en/RWA
+Oracle. (2025). Oracle Database PL/SQL language reference (Release 23ai, F46753-09). Oracle Corporation. https://docs.oracle.com/cd/G11854_01/lnpls/database-pl-sql-language-reference.pdf
