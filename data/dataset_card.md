@@ -21,7 +21,7 @@
 
 - UN Comtrade data is free to access, but it is **not published under an open licence**. Use is governed by the UN Comtrade usage agreement (https://comtradeplus.un.org/license-agreement), which states that the content is copyrighted and restricts copying, redistribution, publication and commercial exploitation without permission from the United Nations.
 - This dataset is used here only for academic coursework, with the source cited.
-- Because the agreement restricts redistribution, keep the GitHub repository private with the instructor added as a collaborator, or confirm with the instructor that a public repository is acceptable.
+
 
 ## 3. Data quality report (counts only, nothing fixed yet)
 
