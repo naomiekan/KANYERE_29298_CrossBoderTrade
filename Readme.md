@@ -107,8 +107,11 @@ Process analysis (actors and data activities): docs/business_process/process_ana
 
 Phase III – Database (PDB) Creation
 
-PDB name: [your PDB name]
-Admin user: [firstname]_admin (DBA role inside the PDB)
-Tablespaces: importcost_data (100M, max 1G), importcost_idx (50M, max 500M), importcost_temp (50M, max 500M)
-Scripts: database/setup/ (01_create_pdb.sql to 05_verify.sql)
-Screenshots: screenshots/
+Oracle version: Oracle Database 21c Enterprise Edition (local installation)
+PDB name: c_29298_naomie_importcost_db (open, state saved)
+Admin user: naomie_admin (DBA role inside the PDB; default tablespace importcost_data, temporary tablespace importcost_temp)
+Tablespaces: importcost_data (100M, autoextend next 10M, max 1G), importcost_idx (50M, autoextend next 10M, max 500M), importcost_temp (50M, autoextend next 10M, max 500M)
+EM Express: https://localhost:5598/em
+Archive log mode: checked in script 04 (a CDB-level setting; the explanation is in the script)
+Scripts: database/setup/ (01_create_pdb.sql to 05_verify.sql, plus 06_em_express.sql)
+Evidence: screenshots/ (PDB open, admin connection, archive log mode, EM Express, verification queries)
