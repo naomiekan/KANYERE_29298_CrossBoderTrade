@@ -95,6 +95,7 @@ A simple web application connected to the Oracle database where an importer ente
 4. Easyship. (n.d.). *Rwanda import duty and taxes calculator*. https://www.easyship.com/duties-and-taxes-calculator/rwanda
 5. World Bank. (n.d.). *Rwanda trade summary* [Data set]. World Integrated Trade Solution (WITS). https://wits.worldbank.org/CountryProfile/en/RWA
 6. Oracle. (2025). *Oracle Database PL/SQL language reference* (Release 23ai, F46753-09). Oracle Corporation. https://docs.oracle.com/cd/G11854_01/lnpls/database-pl-sql-language-reference.pdf
+
 Phase I – Business Process Modeling
 
 Process: Recording an import shipment and calculating its landed cost.
