@@ -95,3 +95,19 @@ A simple web application connected to the Oracle database where an importer ente
 4. Easyship. (n.d.). *Rwanda import duty and taxes calculator*. https://www.easyship.com/duties-and-taxes-calculator/rwanda
 5. World Bank. (n.d.). *Rwanda trade summary* [Data set]. World Integrated Trade Solution (WITS). https://wits.worldbank.org/CountryProfile/en/RWA
 6. Oracle. (2025). *Oracle Database PL/SQL language reference* (Release 23ai, F46753-09). Oracle Corporation. https://docs.oracle.com/cd/G11854_01/lnpls/database-pl-sql-language-reference.pdf
+Phase I – Business Process Modeling
+
+Process: Recording an import shipment and calculating its landed cost.
+Description: An importer records a shipment, the system validates the data, retrieves tariff and exchange rates, and calculates the estimated landed cost. After customs clearance, the actual duties are recorded and compared with the estimate.
+Modeling tool used: diagrams.net (draw.io)
+Published diagram link: [paste your published link here]
+Explanation document: docs/business_process/business_process_explanation.pdf
+Process analysis (actors and data activities): docs/business_process/process_analysis.md
+
+Phase III – Database (PDB) Creation
+
+PDB name: [your PDB name]
+Admin user: [firstname]_admin (DBA role inside the PDB)
+Tablespaces: importcost_data (100M, max 1G), importcost_idx (50M, max 500M), importcost_temp (50M, max 500M)
+Scripts: database/setup/ (01_create_pdb.sql to 05_verify.sql)
+Screenshots: screenshots/
